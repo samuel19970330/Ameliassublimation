@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Amelia's Sublimation | Tus Ideas, Impresas en la Realidad</title>
+    <meta name="description"
+        content="Personalización única de prendas y accesorios con sublimación de alta calidad. Diseños creativos, vibrantes y modernos para ti.">
+    <meta name="keywords"
+        content="sublimación, personalización, camisetas, tazas, gorras, diseños personalizados, streetwear">
+    <meta name="author" content="Amelia's Sublimation">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Amelia's Sublimation | Tus Ideas, Impresas en la Realidad">
+    <meta property="og:description"
+        content="Personalización única de prendas y accesorios con sublimación de alta calidad.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ameliassublimation.com">
+    <meta property="og:image" content="./assets/images/hero/background.png">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Amelia's Sublimation | Tus Ideas, Impresas en la Realidad">
+    <meta name="twitter:description"
+        content="Personalización única de prendas y accesorios con sublimación de alta calidad.">
+    <meta name="twitter:image" content="./assets/images/hero/background.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Anime.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-theme="light">
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="./assets/images/logo.png" alt="Amelia's Sublimation Logo" class="logo">
+            </div>
+            <div class="nav-links">
+                <a href="#showcase" class="nav-link">Productos</a>
+                <a href="#process" class="nav-link">Proceso</a>
+                <a href="#custom" class="nav-link">Personalizado</a>
+                <a href="#instagram" class="nav-link">Instagram</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-line">Tus ideas,</span>
+                    <span class="hero-line gradient-text">impresas en la realidad</span>
+                </h1>
+                <p class="hero-subtitle">Diseños únicos, creativos y de alta calidad que reflejan tu personalidad</p>
+                <button class="cta-button bounce" id="ctaButton">
+                    <span>Crea tu diseño</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Showcase Section -->
+    <section class="showcase" id="showcase">
+        <div class="container">
+            <h2 class="section-title">
+                Nuestros <span class="gradient-text">Diseños</span>
+            </h2>
+            <p class="section-subtitle">Explora nuestra colección de productos personalizados</p>
+
+            <div class="masonry-grid" id="masonryGrid">
+                <div class="masonry-item" data-category="tshirt">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./assets/images/products/tshirt_geometric.png"
+                                alt="Camiseta con diseño geométrico vibrante">
+                            <div class="product-overlay">
+                                <button class="product-btn">Ver más</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Camiseta Geométrica</h3>
+                            <p>Diseño moderno streetwear</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="masonry-item" data-category="mug">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./assets/images/products/mug_abstract.png" alt="Taza con arte abstracto colorido">
+                            <div class="product-overlay">
+                                <button class="product-btn">Ver más</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Taza Abstracta</h3>
+                            <p>Arte vibrante para tu café</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="masonry-item" data-category="cap">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./assets/images/products/cap_gradient.png" alt="Gorra con gradiente neón">
+                            <div class="product-overlay">
+                                <button class="product-btn">Ver más</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Gorra Gradiente</h3>
+                            <p>Estilo urbano único</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="masonry-item" data-category="tshirt">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./assets/images/products/tshirt_tropical.png"
+                                alt="Camiseta con estampado tropical neón">
+                            <div class="product-overlay">
+                                <button class="product-btn">Ver más</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Camiseta Tropical</h3>
+                            <p>Vibes de verano neón</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="masonry-item" data-category="mug">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./assets/images/products/mug_personalized.png"
+                                alt="Taza personalizada con nombre">
+                            <div class="product-overlay">
+                                <button class="product-btn">Ver más</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Taza Personalizada</h3>
+                            <p>Tu nombre, tu estilo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="masonry-item" data-category="cap">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./assets/images/products/cap_snapback.png" alt="Snapback con diseño abstracto">
+                            <div class="product-overlay">
+                                <button class="product-btn">Ver más</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Snapback Premium</h3>
+                            <p>Diseño exclusivo urbano</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <h2 class="section-title">
+                Nuestro <span class="gradient-text">Proceso</span>
+            </h2>
+            <p class="section-subtitle">De la imaginación a la realidad en 3 simples pasos</p>
+
+            <div class="process-flow">
+                <div class="process-step" data-step="1">
+                    <div class="process-icon">
+                        <img src="./assets/images/process/imagine.png" alt="Icono de imaginación">
+                    </div>
+                    <div class="process-content">
+                        <h3>Tú lo imaginas</h3>
+                        <p>Comparte tu idea, concepto o inspiración con nosotros</p>
+                    </div>
+                    <div class="process-number">01</div>
+                </div>
+
+                <div class="process-arrow">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                        <path d="M15 30H45M45 30L35 20M45 30L35 40" stroke="url(#gradient1)" stroke-width="3"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <defs>
+                            <linearGradient id="gradient1" x1="15" y1="30" x2="45" y2="30">
+                                <stop offset="0%" stop-color="#FF0080" />
+                                <stop offset="100%" stop-color="#00F0FF" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+
+                <div class="process-step" data-step="2">
+                    <div class="process-icon">
+                        <img src="./assets/images/process/design.png" alt="Icono de diseño">
+                    </div>
+                    <div class="process-content">
+                        <h3>Nosotros lo diseñamos</h3>
+                        <p>Nuestro equipo crea un diseño único y personalizado para ti</p>
+                    </div>
+                    <div class="process-number">02</div>
+                </div>
+
+                <div class="process-arrow">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                        <path d="M15 30H45M45 30L35 20M45 30L35 40" stroke="url(#gradient2)" stroke-width="3"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <defs>
+                            <linearGradient id="gradient2" x1="15" y1="30" x2="45" y2="30">
+                                <stop offset="0%" stop-color="#00F0FF" />
+                                <stop offset="100%" stop-color="#FF6B00" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+
+                <div class="process-step" data-step="3">
+                    <div class="process-icon">
+                        <img src="./assets/images/process/delivery.png" alt="Icono de entrega">
+                    </div>
+                    <div class="process-content">
+                        <h3>Lo recibes en casa</h3>
+                        <p>Tu producto personalizado llega directo a tu puerta</p>
+                    </div>
+                    <div class="process-number">03</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Orders Section -->
+    <section class="custom-orders" id="custom">
+        <div class="container">
+            <div class="custom-content">
+                <div class="custom-visual">
+                    <img src="./assets/images/custom/orders.png" alt="Diseño de pedidos personalizados">
+                </div>
+                <div class="custom-info">
+                    <h2 class="section-title">
+                        Proyectos <span class="gradient-text">Especiales</span>
+                    </h2>
+                    <p class="custom-description">
+                        ¿Tienes una idea única en mente? ¿Necesitas productos personalizados para tu evento, negocio o
+                        regalo especial?
+                    </p>
+                    <ul class="custom-features">
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M20 6L9 17L4 12" stroke="#FF0080" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <span>Diseños 100% personalizados</span>
+                        </li>
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M20 6L9 17L4 12" stroke="#00F0FF" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <span>Pedidos al por mayor</span>
+                        </li>
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M20 6L9 17L4 12" stroke="#FF6B00" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <span>Asesoría creativa gratuita</span>
+                        </li>
+                    </ul>
+                    <button class="cta-button secondary" id="customOrderBtn">
+                        <span>Solicitar cotización</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="instagram" id="instagram">
+        <div class="container">
+            <h2 class="section-title">
+                Síguenos en <span class="gradient-text">Instagram</span>
+            </h2>
+            <p class="section-subtitle">Descubre más diseños y proyectos en nuestra galería</p>
+
+            <div class="instagram-grid">
+                <a href="https://www.instagram.com/amelias.sublimation" target="_blank" class="instagram-item"
+                    aria-label="Ver en Instagram">
+                    <img src="./assets/images/products/tshirt_geometric.png" alt="Diseño en Instagram">
+                    <div class="instagram-overlay">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/amelias.sublimation" target="_blank" class="instagram-item"
+                    aria-label="Ver en Instagram">
+                    <img src="./assets/images/products/mug_abstract.png" alt="Diseño en Instagram">
+                    <div class="instagram-overlay">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/amelias.sublimation" target="_blank" class="instagram-item"
+                    aria-label="Ver en Instagram">
+                    <img src="./assets/images/products/cap_gradient.png" alt="Diseño en Instagram">
+                    <div class="instagram-overlay">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/amelias.sublimation" target="_blank" class="instagram-item"
+                    aria-label="Ver en Instagram">
+                    <img src="./assets/images/products/tshirt_tropical.png" alt="Diseño en Instagram">
+                    <div class="instagram-overlay">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </div>
+                </a>
+            </div>
+
+            <a href="https://www.instagram.com/amelias.sublimation" target="_blank" class="instagram-cta">
+                <button class="cta-button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                    <span>Seguir @amelias.sublimation</span>
+                </button>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="./assets/images/logo.png" alt="Amelia's Sublimation Logo" class="footer-logo">
+                    <p>Transformando ideas en realidad desde 2024</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Productos</h4>
+                        <ul>
+                            <li><a href="#showcase">Camisetas</a></li>
+                            <li><a href="#showcase">Tazas</a></li>
+                            <li><a href="#showcase">Gorras</a></li>
+                            <li><a href="#custom">Personalizado</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contacto</h4>
+                        <ul>
+                            <li><a href="mailto:info@ameliassublimation.com">info@ameliassublimation.com</a></li>
+                            <li><a href="tel:+573001234567">+57 300 123 4567</a></li>
+                            <li><a href="https://www.instagram.com/amelias.sublimation" target="_blank">Instagram</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Amelia's Sublimation. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
